@@ -1,0 +1,24 @@
+{
+  "Name": "A Multimodal Dataset for Investigating Working Memory in Presence of Music",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "ODC-By-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "EthicsApprovals": [
+    "2.2 Experimental procedures The experimental procedures in this study were approved by the institutional review board at the University of Houston, TX, USA (STUDY00002013). Ethics statement The studies involving humans were approved by Institutional Review Board at the University of Houston, TX, USA. (pmc_html:PMC11220373 (doi:10.3389/fnins.2024.1406814))"
+  ],
+  "ReferencesAndLinks": [
+    "https://physionet.org/content/multimodal-nback-music/1.0.0/",
+    "https://doi.org/10.3389/fnins.2024.1406814"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://physionet.org/content/multimodal-nback-music/1.0.0/",
+      "DOI": "doi:10.13026/6vh4-dk68"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

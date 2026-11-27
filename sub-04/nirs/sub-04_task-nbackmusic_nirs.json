@@ -1,0 +1,12 @@
+{
+  "TaskName": "nbackmusic",
+  "SamplingFrequency": 7.6294,
+  "NIRSChannelCount": 44,
+  "NIRSSourceOptodeCount": 44,
+  "NIRSDetectorOptodeCount": 1,
+  "RecordingDuration": 2957.51,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 44,
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSport 2"
+}
