@@ -1,49 +1,25 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
-  },
-  "related_identifiers": [
-    {
-      "identifier": "10.13026/6vh4-dk68",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.3389/fnins.2024.1406814",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001007",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001007",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
+  "pipeline_stage": "enriched",
   "title": "A Multimodal Dataset for Investigating Working Memory in Presence of Music",
+  "description": "A BIDS-formatted fNIRS dataset for investigating working memory in the presence of music, derived from the PhysioNet release of a multimodal n-back working memory study conducted at the University of Houston. Participants performed n-back tasks while hemodynamic activity was recorded with functional near-infrared spectroscopy (fNIRS). The data support research on how music affects cognitive performance and hemodynamic responses.",
   "license": "ODC-By-1.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "72.47 MB (6 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "A BIDS-formatted dataset for investigating working memory in the presence of music, built around functional near-infrared spectroscopy (fNIRS) recordings acquired during an n-back task. This pilot study examines how background music relates to working memory performance and prefrontal cortical hemodynamic activity. The BIDS release contains the fNIRS recordings (SNIRF format) with associated task events and metadata. Data collection was approved by the institutional review board at the University of Houston (STUDY00002013). It is a BIDS conversion of the original PhysioNet release (Khazaei et al.), and the associated publication is a Frontiers in Neuroscience data paper.",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Saman Khazaei": {},
+    "Srinidhi Parshi": {},
+    "Samiul Alam": {
+      "orcid": "0000-0002-8458-4642",
+      "affiliations": [
+        {
+          "name": "University of Houston"
+        }
+      ]
+    },
+    "Md Rafiul Amin": {},
+    "Rose T Faghih": {}
+  },
   "keywords": [
     {
       "term": "fNIRS"
@@ -59,14 +35,55 @@
       "term": "n-back task"
     },
     {
-      "term": "cognition"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "hemodynamic activity"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "pilot study"
+      "term": "hemodynamic response"
+    },
+    {
+      "term": "cognitive performance"
     }
   ],
-  "source_hash": "37b59aae67f5978ee6bd1abc45a37cc63d2a5789ba04c850bb766572727ed49e"
+  "related_identifiers": [
+    {
+      "identifier": "10.13026/6vh4-dk68",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnins.2024.1406814",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001007",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001007",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "72.47 MB (6 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "5b6b0cb2197e989ef747d9b0ad8831039bd285d1e93dae3c8a9f9170faaf7c4f"
 }
