@@ -5,7 +5,11 @@
   "License": "ODC-By-1.0",
   "Version": "1.0.0",
   "Authors": [
-    "Original Dataset Authors (see SourceDatasets)"
+    "Saman Khazaei",
+    "Srinidhi Parshi",
+    "Samiul Alam",
+    "Md Rafiul Amin",
+    "Rose T Faghih"
   ],
   "EthicsApprovals": [
     "2.2 Experimental procedures The experimental procedures in this study were approved by the institutional review board at the University of Houston, TX, USA (STUDY00002013). Ethics statement The studies involving humans were approved by Institutional Review Board at the University of Houston, TX, USA. (pmc_html:PMC11220373 (doi:10.3389/fnins.2024.1406814))"
