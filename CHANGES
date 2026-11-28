@@ -1,3 +1,7 @@
+1.0.2 2026-11-28
+  - SNIRF files: probe/wavelengths set to the placeholder [0, 0] (the source states no wavelengths) so that readers which require the field can open the files.
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.1 2026-11-28
   - DatasetType set to derivative: the release holds nirsLAB-processed hemoglobin; the release's readme is quoted in GeneratedBy and README.
   - EthicsApprovals replaced by the verbatim sentences (section headings had been merged into the quote).

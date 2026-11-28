@@ -8,5 +8,6 @@
   "RecordingType": "continuous",
   "MiscChannelCount": 44,
   "Manufacturer": "NIRx",
-  "ManufacturersModelName": "NIRSport 2"
+  "ManufacturersModelName": "NIRSport 2",
+  "SNIRFContainerNotes": "/nirs/probe/wavelengths holds [0, 0]. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example mne.io.read_raw_snirf) require the field before they open a file of concentrations. Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered. mne.io.read_raw_snirf (MNE-Python 1.13.2) still does not open these files because of their content (a data type or chromophore set the released reader does not accept; see mne-tools/mne-python pull requests 14562 and 14608). h5py or a SNIRF library reads them; they pass the pysnirf2 validator."
 }
