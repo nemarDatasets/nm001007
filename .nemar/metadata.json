@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "A Multimodal Dataset for Investigating Working Memory in Presence of Music",
-  "description": "A BIDS-formatted fNIRS dataset for investigating working memory in the presence of music, derived from the PhysioNet release of a multimodal n-back working memory study conducted at the University of Houston. Participants performed n-back tasks while hemodynamic activity was recorded with functional near-infrared spectroscopy (fNIRS). The data support research on how music affects cognitive performance and hemodynamic responses.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a subset of the PhysioNet multimodal n-back music release, investigating working memory in the presence of music. It contains processed oxygenated and total hemoglobin concentrations from 44 fNIRS channels, recorded with a NIRSport 2 in 5 participants during a continuous n-back task with music. Event markers are derived from the release's trigger files.",
   "license": "ODC-By-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Saman Khazaei": {},
@@ -29,24 +29,17 @@
     },
     {
       "term": "Music",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
     },
     {
       "term": "n-back task"
     },
     {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH"
+      "term": "hemoglobin"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "hemodynamic response"
-    },
-    {
-      "term": "cognitive performance"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -58,7 +51,7 @@
     {
       "identifier": "10.3389/fnins.2024.1406814",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001007",
@@ -85,5 +78,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5b6b0cb2197e989ef747d9b0ad8831039bd285d1e93dae3c8a9f9170faaf7c4f"
+  "methods_description": "fNIRS data were collected with a NIRSport 2 system at a sampling frequency of 7.6294 Hz from 44 channels and processed with nirsLAB into hemoglobin concentrations. Each participant has one continuous recording of about 42 to 49 minutes during an n-back task with music. Events come from the release's trigger CSV files.",
+  "source_hash": "52004fdb59f705c8533ccc17ef797a45ed307d026c9cc2c98bb4f9cc4a4de57f"
 }
