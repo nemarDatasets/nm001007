@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Multimodal Dataset for Investigating Working Memory in Presence of Music",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a subset of the PhysioNet multimodal n-back music release, investigating working memory in the presence of music. It contains processed oxygenated and total hemoglobin concentrations from 44 fNIRS channels, recorded with a NIRSport 2 in 5 participants during a continuous n-back task with music. Event markers are derived from the release's trigger files.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a subset of the PhysioNet multimodal n-back music dataset, which investigates working memory in the presence of music. This copy contains processed oxygenated and total hemoglobin concentrations from 44 fNIRS channels for 5 participants, each recorded continuously for about 42 to 49 minutes during an n-back task with music. Event markers are derived from the release's trigger files.",
+  "methods_description": "fNIRS data were collected with a NIRSport 2 system and processed with nirsLAB into hemoglobin concentrations (HbO, HbT) across 44 channels at a sampling frequency of 7.6294 Hz. The original release's CSV files were converted to SNIRF without further signal processing.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -78,6 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "fNIRS data were collected with a NIRSport 2 system at a sampling frequency of 7.6294 Hz from 44 channels and processed with nirsLAB into hemoglobin concentrations. Each participant has one continuous recording of about 42 to 49 minutes during an n-back task with music. Events come from the release's trigger CSV files.",
-  "source_hash": "52004fdb59f705c8533ccc17ef797a45ed307d026c9cc2c98bb4f9cc4a4de57f"
+  "source_hash": "0817edd2cb8f27363a4ccd20a46ff6508165a3caf8d6b34bc615b756c552db46"
 }
