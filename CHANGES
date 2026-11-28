@@ -1,2 +1,6 @@
+1.0.1 2026-11-28
+  - DatasetType set to derivative: the release holds nirsLAB-processed hemoglobin; the release's readme is quoted in GeneratedBy and README.
+  - EthicsApprovals replaced by the verbatim sentences (section headings had been merged into the quote).
+  - channels.tsv units changed from mmol/L to n/a (the release says 'millimole (mmol)'); placeholder channel labels documented; README rewritten from the source.
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (ODC-By-1.0, verified ethics, privacy-sanitized).

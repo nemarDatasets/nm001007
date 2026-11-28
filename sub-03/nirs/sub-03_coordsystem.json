@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
   "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "The source file stores no optode positions; optodes.tsv coordinates are n/a."
+  "NIRSCoordinateSystemDescription": "The release gives the optode layout only as a picture; optodes.tsv coordinates are n/a and S<k>/D1 are placeholder labels for source channel <k> (1-44)."
 }

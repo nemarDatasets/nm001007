@@ -1,7 +1,7 @@
 {
   "Name": "A Multimodal Dataset for Investigating Working Memory in Presence of Music",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "ODC-By-1.0",
   "Version": "1.0.0",
   "Authors": [
@@ -12,7 +12,8 @@
     "Rose T Faghih"
   ],
   "EthicsApprovals": [
-    "2.2 Experimental procedures The experimental procedures in this study were approved by the institutional review board at the University of Houston, TX, USA (STUDY00002013). Ethics statement The studies involving humans were approved by Institutional Review Board at the University of Houston, TX, USA. (pmc_html:PMC11220373 (doi:10.3389/fnins.2024.1406814))"
+    "The experimental procedures in this study were approved by the institutional review board at the University of Houston, TX, USA (STUDY00002013). (Khazaei et al. 2024, Front. Neurosci., doi:10.3389/fnins.2024.1406814, section 2.2; Europe PMC PMC11220373)",
+    "The studies involving humans were approved by Institutional Review Board at the University of Houston, TX, USA. The studies were conducted in accordance with the local legislation and institutional requirements. The participants provided their written informed consent to participate in this study. (same paper, Ethics statement)"
   ],
   "ReferencesAndLinks": [
     "https://physionet.org/content/multimodal-nback-music/1.0.0/",
@@ -24,5 +25,15 @@
       "DOI": "doi:10.13026/6vh4-dk68"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the PhysioNet release (doi:10.13026/6vh4-dk68) and the associated paper (doi:10.3389/fnins.2024.1406814).",
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Processed hemoglobin as released on PhysioNet; this copy converts the released processed files, not a raw recording. fNIRS_data/readme.txt: 'fNIRS data collected via NIRSport 2 and processed with Nirslab software and stored in \"fNIRS data\" folder. The processed total hemoglobin (tothb), oxygenated hemoglobin (ohb), deoxygenated hemoglobin (dohb), and saturated oxygen level (O2) data in millimole (mmol) for each subject collected from 44 channels (channel 1 - 44) are available through folders in CSV format. The recording start time is 0 and the sampling frequency is 7.6294 Hz.' The nirsLAB processing settings are not given in the release."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS converter",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
+    }
+  ]
 }
