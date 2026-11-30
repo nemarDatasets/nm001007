@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Multimodal Dataset for Investigating Working Memory in Presence of Music",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a subset of the PhysioNet multimodal n-back music dataset, which investigates working memory in the presence of music. This copy contains processed oxygenated and total hemoglobin concentrations from 44 fNIRS channels for 5 participants, each recorded continuously for about 42 to 49 minutes during an n-back task with music. Event markers are derived from the release's trigger files.",
-  "methods_description": "fNIRS data were collected with a NIRSport 2 system and processed with nirsLAB into hemoglobin concentrations (HbO, HbT) across 44 channels at a sampling frequency of 7.6294 Hz. The original release's CSV files were converted to SNIRF without further signal processing.",
+  "description": "A NEMAR BIDS-NIRS derivative of the PhysioNet multimodal n-back music dataset, which investigates working memory in the presence of music. This copy holds processed oxygenated and total hemoglobin concentrations from 44 fNIRS channels for 5 participants, each with one continuous recording of about 42 to 49 minutes. The recordings were converted to SNIRF with event timing taken from the release's trigger files.",
+  "methods_description": "fNIRS data were collected with a NIRSport 2 and processed with nirsLAB into total, oxygenated, deoxygenated hemoglobin and O2 saturation, sampled at 7.6294 Hz across 44 channels. This copy converts the released processed CSV files to SNIRF, keeping HbO and HbT. Events come from the release's trigger files.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,16 +31,26 @@
     {
       "term": "Music",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
     },
     {
       "term": "n-back task"
     },
     {
-      "term": "hemoglobin"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "multimodal"
     }
   ],
   "related_identifiers": [
@@ -71,13 +81,14 @@
     "nirs"
   ],
   "sizes": [
-    "72.47 MB (6 files)"
+    "145 MB (11 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0817edd2cb8f27363a4ccd20a46ff6508165a3caf8d6b34bc615b756c552db46"
+  "source_hash": "01c921f67bed5b04f046b0f63768f697d83d0dabf6804ff4b4ccf68b5127c7c1"
 }
