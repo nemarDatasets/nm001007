@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "A Multimodal Dataset for Investigating Working Memory in Presence of Music",
-  "description": "A NEMAR BIDS-NIRS derivative of the PhysioNet multimodal n-back music dataset, which investigates working memory in the presence of music. This copy holds processed oxygenated and total hemoglobin concentrations from 44 fNIRS channels for 5 participants, each with one continuous recording of about 42 to 49 minutes. The recordings were converted to SNIRF with event timing taken from the release's trigger files.",
-  "methods_description": "fNIRS data were collected with a NIRSport 2 and processed with nirsLAB into total, oxygenated, deoxygenated hemoglobin and O2 saturation, sampled at 7.6294 Hz across 44 channels. This copy converts the released processed CSV files to SNIRF, keeping HbO and HbT. Events come from the release's trigger files.",
+  "description": "A NEMAR BIDS-NIRS conversion (SNIRF) of a subset of the PhysioNet multimodal n-back music dataset (Khazaei et al.), which investigates working memory in the presence of music. This copy includes five participants, each with one continuous recording of about 42 to 49 minutes during the nbackmusic task. It provides processed oxygenated and total hemoglobin concentrations from 44 fNIRS channels, together with task events. The associated Frontiers paper describes the full release, of which this is a subset.",
+  "methods_description": "fNIRS data were collected with a NIRSport 2 system and processed with nirsLAB by the original depositors into hemoglobin concentrations (44 channels, 7.6294 Hz sampling). Events were taken from the release trigger files. The data were converted to SNIRF without further signal processing.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,31 +26,27 @@
       "term": "fNIRS"
     },
     {
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH"
+    },
+    {
       "term": "working memory"
     },
     {
-      "term": "Music",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "n-back task"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Music",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "term": "hemoglobin"
     },
     {
-      "term": "multimodal"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -90,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "01c921f67bed5b04f046b0f63768f697d83d0dabf6804ff4b4ccf68b5127c7c1"
+  "source_hash": "63d570ea72a800e4e12e3cf729f9252ade4b69db6dc5d529d0b0ad372eab7605"
 }
