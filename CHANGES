@@ -1,3 +1,6 @@
+1.0.3 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.2 2026-11-28
   - SNIRF files: probe/wavelengths set to the placeholder [0, 0] (the source states no wavelengths) so that readers which require the field can open the files.
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
